@@ -34,6 +34,10 @@
 body{
    font-family: var(--body-font);
 }
+
+div#container-wrap {
+    background: url(https://scp-zhtr.github.io/sandbox_body_bg.png) top left repeat-x;
+}
    
 #page-content strong{
     font-family: "Noto Sans TC";
